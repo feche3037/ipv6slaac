@@ -30,7 +30,7 @@ topology:
            
 
   links:
-    - endpoints: ["router-cisco:Ethernet0/1","nokia-switch:e1-1"]    
+    - endpoints: ["router-cisco:Ethernet0/1","switch-nokia:e1-1"]    
     - endpoints: ["PC1:eth1","switch-nokia:e1-2"]
       mtu: 1500
     - endpoints: ["PC2:eth1","switch-nokia:e1-3"]
